@@ -1,0 +1,24 @@
+{
+  "noise_type": "car",
+  "levels": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "sample_rate": 8000,
+  "phrases": [
+    "sp04",
+    "sp23",
+    "sp21"
+  ],
+  "filter": {
+    "kind": "butterworth_bandstop",
+    "order": 4,
+    "f_low_hz": 500,
+    "f_high_hz": 840,
+    "peak_noise_hz": 796.875,
+    "zero_phase": "sosfiltfilt"
+  },
+  "break_even_input_snr_db": 3.23
+}
